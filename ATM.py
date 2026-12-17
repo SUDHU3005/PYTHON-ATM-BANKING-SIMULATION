@@ -1,5 +1,5 @@
 #ATM BANK SIMULATION
-pin=3005
+pin=0000
 current_pin=int(input("ENTER YOUR PIN CODE:"))
 if current_pin==pin:
    balance=10000
