@@ -1,4 +1,5 @@
 #ATM BANK SIMULATION
+#THE PIN DOESN"T STORE
 pin=0000
 current_pin=int(input("ENTER YOUR PIN CODE:"))
 if current_pin==pin:
